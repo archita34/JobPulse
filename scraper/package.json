@@ -1,0 +1,14 @@
+{
+  "name": "job-market-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "seed": "node seed.js",
+    "scrape": "node scraper.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "better-sqlite3": "^9.4.0",
+    "cheerio": "^1.0.0-rc.12"
+  }
+}
